@@ -1,5 +1,6 @@
 import TfLogo from "../assets/TF logo.png";
 import NewLogo from "../assets/NewLogo.png";
+import ElfeLogo from "../assets/ELFE.png";
 
 const skills = [
   {
@@ -80,16 +81,24 @@ export default function PortfolioPage() {
         <iframe className="w-full aspect-video rounded-lg shadow-lg" src="https://www.youtube.com/embed/qqpjtZPAyzA?si=zhlVvTP19Ke6wkw-&start=9" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
         <iframe className="w-full aspect-video rounded-lg shadow-lg" src="https://www.youtube.com/embed/TUlsMHJ78Gc?si=JGlsJ0LZi7mVfnYA&start=10" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
 
-        <div className="rounded-lg border border-white/15 bg-black/30 p-4 shadow-lg flex flex-col justify-center items-center gap-10">
-          {/* Linked Images */}
-          <a href="https://truefan.netlify.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-3 max-w-[600px] px-10 py-8 rounded-lg border border-blue-200/30 bg-white/10 shadow-md hover:border-blue-200 hover:shadow-[0_0_22px_rgba(147,197,253,0.7)] transition-all duration-300">
-            <img src={TfLogo} alt="Visit first website" className="h-24 w-auto block" />
-            <h3 className="text-white text-xl font-semibold">Artist Search Tool</h3>
-          </a>
-          <a href="https://truefanplaylists.netlify.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-3 max-w-[600px] px-10 py-8 rounded-lg border border-blue-200/30 bg-white/10 shadow-md hover:border-blue-200 hover:shadow-[0_0_22px_rgba(147,197,253,0.7)] transition-all duration-300">
-            <img src={NewLogo} alt="Visit second website" className="h-24 w-auto block" />
-            <h3 className="text-white text-xl font-semibold">Playlist Curator Tool</h3>
-          </a>
+        <div className="rounded-lg border border-white/15 bg-black/30 p-4 shadow-lg flex items-center justify-center min-h-80">
+          <div className="grid grid-cols-2 gap-4">
+            {/* Linked Items */}
+            <a href="https://truefan.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center justify-center gap-4 px-10 py-8 rounded-lg border border-blue-200/30 bg-white/10 shadow-md hover:border-blue-200 hover:shadow-[0_0_22px_rgba(147,197,253,0.7)] transition-all duration-300">
+              <img src={TfLogo} alt="Visit first website" className="h-20 w-auto" />
+              <h3 className="text-white text-center text-sm font-semibold">Artist Search Tool</h3>
+            </a>
+            <a href="https://truefanplaylists.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center justify-center gap-4 px-10 py-8 rounded-lg border border-blue-200/30 bg-white/10 shadow-md hover:border-blue-200 hover:shadow-[0_0_22px_rgba(147,197,253,0.7)] transition-all duration-300">
+              <img src={NewLogo} alt="Visit second website" className="h-20 w-auto" />
+              <h3 className="text-white text-center text-sm font-semibold">Playlist Curator Tool</h3>
+            </a>
+            <div className="col-span-2 flex justify-center">
+              <a href="https://www.eastlansingfamilyeyecare.com/" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center justify-center gap-4 px-10 py-8 rounded-lg border border-blue-200/30 bg-white/10 shadow-md hover:border-blue-200 hover:shadow-[0_0_22px_rgba(147,197,253,0.7)] transition-all duration-300">
+                <img src={ElfeLogo} alt="East Lansing Family Eye Care" className="h-20 w-auto" />
+                <h3 className="text-white text-center text-sm font-semibold">East Lansing Family Eyecare Website</h3>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
